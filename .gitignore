@@ -3,5 +3,4 @@ client/.env
 server/node_modules
 server/.env
 server/dist
-config.bat
 node_modules
